@@ -1,7 +1,19 @@
 body {
-    font-family: 'Courier New', Courier, monospace;
+    font-family: 'Times New Roman', Times, serif;
     display: flex;
     flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden; /* empeche le déplacement horizontal*/
+}
+
+main{
+    flex-grow: 1;
+}
+
+
+h1, h2 {
+    font-family: 'Courier New', Courier, monospace;
 }
 
 h1 {
@@ -10,4 +22,11 @@ h1 {
     text-decoration: underline;
 }
 
+button {
+    font-family: inherit;
+}
 
+
+footer{
+    padding-bottom: 16px; /* paddinf : margin interne / bottom : le bas*/
+}
