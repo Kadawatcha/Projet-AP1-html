@@ -1,38 +1,58 @@
 body {
-    font-family: 'Times New Roman', Times, serif;
-    display: flex;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* police sans-serif*/
+    display: flex; /* active Flexbox pour gérer la position du footer principalement */
+     /*Ducp la on a activé flexbox sauf lui il y mets par défaut en orientation verticale
+     donc avec le flex direction on lui dit d'y mettre de haut en bas avec column
+
+     https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/flex-direction pour les démos
+     */
     flex-direction: column;
-    min-height: 100vh;
-    margin: 0;
-    overflow-x: hidden; /* empeche le déplacement horizontal*/
+    min-height: 100vh;  /* force la page à faire au minimum 100% de la hauteur de l'écran (vh = hauteur de la fenêtre) */
+
+
+    /* Tous les navigateurs par défaut ajoutent une marge de 8px à l'extérieur de notre body (me demandez pas pourquoi)
+    Comme on vient de mettre min-height: 100vh, ça rajoute 8px en haut et en bas (100vh + 16px) donc la page déborde
+    et ça crée un scroll inutile + un bord vide sur les côtés (les 4 ducp) , donc on supprime ça avec margin: 0 */
+    margin: 0; 
+
+    
+    overflow-x: hidden; /*Supprime la barre de défilement horizontale, on n'en a pas besoin*/
 }
 
 main{
-    flex-grow: 1;
-}
-
-
-h1, h2 {
-    font-family: 'Courier New', Courier, monospace;
+    flex-grow: 1; /* prend tout l'espace vertical libre disponible : donc pousse le footer en bas d'écran même s'il n'y a pas d'éléments */
     text-align: center;
 }
 
-h1 {
-    text-align: center;
-    font-size: 2rem;
-    text-decoration: underline;
+h1{
+    font-size: 32px;
+    font-weight: 700; /* Epaisseur des lettres */
 }
 
 h2 {
-    font-size: 1rem;
+    font-size: 20px;
+    font-weight: 400;
+    color: #444; /*Couleur txt*/
 }
 
-button {
 
-    /* cas spécial bouton (sinon le navigateur applique une police spéciale pour les boutons
-    au lieu de ma super police ; ) (et autres elements ) */
-    font-family: inherit; 
+.subtitle{
+    margin-bottom: 100px; /*Ajoute un espace entre mon sous-titre et le sélecteur3 */
 }
+
+
+.lbl-select{
+    font-family: inherit; /* même police que le body, il hérite*/
+    font-size: 15px;
+    text-align: center;
+    border-radius: 8px;
+    width: 400px;
+    height: 50px;
+
+
+}
+
+
 
 
 footer{
