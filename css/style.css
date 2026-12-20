@@ -1,3 +1,19 @@
+
+/*
+
+
+
+Notes perso : 
+
+- le padding suit l'ordre des aiguilles d'une montre !! HAUT / DROITE / BAS / GAUCHE 
+
+
+
+
+
+
+*/
+
 body {
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* police sans-serif*/
     display: flex; /* active Flexbox pour gérer la position du footer principalement */
@@ -48,8 +64,24 @@ h2 {
     border-radius: 8px;
     width: 400px;
     height: 50px;
+    padding: 0 16px;
+    color: #222;
+    background-color: #f8f9fa;
+    border: 1.5px solid #004a959c;
+    cursor: pointer; /* petit plus amusant */
+}
+
+.lbl-select:hover { /*hore = quand on survole */
+    border-color: #888;
+}
 
 
+.lbl-select option {
+    font-family: inherit;
+    font-size: 15px;
+    color: #222;
+    background-color: #fff;
+    padding: 10px;
 }
 
 
