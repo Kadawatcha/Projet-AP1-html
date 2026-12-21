@@ -7,7 +7,11 @@ Notes perso :
 
 - le padding suit l'ordre des aiguilles d'une montre !! HAUT / DROITE / BAS / GAUCHE 
 
-
+margin :
+1 valeur (margin: 20px;). Applique 20px sur les 4 côtés.
+2 valeurs (margin: 10px 20px;). 10px en haut/bas, 20px à gauche/droite.
+3 valeurs (margin: 10px 20px 30px;). 10px en haut, 20px à gauche/droite, 30px en bas.
+4 valeurs (margin: 10px 20px 30px 40px;). Haut, droite, bas, gauche.
 
 
 
@@ -84,7 +88,15 @@ h2 {
     padding: 10px;
 }
 
+table {
+    margin: 20px auto;
+    border-collapse: collapse;  /* sans ça mes tableaux aurait des doubles traits par défaut (moches)*/
+}
 
+th, td {
+    border: 1px solid #d0d7de; 
+    padding: 10px 20px;
+}
 
 
 footer{
