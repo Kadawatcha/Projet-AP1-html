@@ -1,50 +1,36 @@
-
 /*
+Notes perso :
 
-
-
-Notes perso : 
-
-- le padding suit l'ordre des aiguilles d'une montre !! HAUT / DROITE / BAS / GAUCHE 
+- le padding suit l'ordre des aiguilles d'une montre !! HAUT / DROITE / BAS / GAUCHE
 
 margin :
 1 valeur (margin: 20px;). Applique 20px sur les 4 côtés.
 2 valeurs (margin: 10px 20px;). 10px en haut/bas, 20px à gauche/droite.
 3 valeurs (margin: 10px 20px 30px;). 10px en haut, 20px à gauche/droite, 30px en bas.
 4 valeurs (margin: 10px 20px 30px 40px;). Haut, droite, bas, gauche.
-
-
-
-
 */
 
 body {
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* police sans-serif*/
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* police sans-serif */
     display: flex; /* active Flexbox pour gérer la position du footer principalement */
-     /*Ducp la on a activé flexbox sauf lui il y mets par défaut en orientation verticale
-     donc avec le flex direction on lui dit d'y mettre de haut en bas avec column
-
-     https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/flex-direction pour les démos
-     */
+    /* Ducp la on a activé flexbox sauf lui il y mets par défaut en orientation verticale
+    donc avec le flex direction on lui dit d'y mettre de haut en bas avec column
+    https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/flex-direction pour les démos */
     flex-direction: column;
-    min-height: 100vh;  /* force la page à faire au minimum 100% de la hauteur de l'écran (vh = hauteur de la fenêtre) */
-
-
+    min-height: 100vh; /* force la page à faire au minimum 100% de la hauteur de l'écran (vh = hauteur de la fenêtre) */
     /* Tous les navigateurs par défaut ajoutent une marge de 8px à l'extérieur de notre body (me demandez pas pourquoi)
     Comme on vient de mettre min-height: 100vh, ça rajoute 8px en haut et en bas (100vh + 16px) donc la page déborde
-    et ça crée un scroll inutile + un bord vide sur les côtés (les 4 ducp) , donc on supprime ça avec margin: 0 */
-    margin: 0; 
-
-    
-    overflow-x: hidden; /*Supprime la barre de défilement horizontale, on n'en a pas besoin*/
+    et ça crée un scroll inutile + un bord vide sur les côtés (les 4 ducp), donc on supprime ça avec margin: 0 */
+    margin: 0;
+    overflow-x: hidden; /* Supprime la barre de défilement horizontale, on n'en a pas besoin */
 }
 
-main{
+main {
     flex-grow: 1; /* prend tout l'espace vertical libre disponible : donc pousse le footer en bas d'écran même s'il n'y a pas d'éléments */
     text-align: center;
 }
 
-h1{
+h1 {
     font-size: 32px;
     font-weight: 700; /* Epaisseur des lettres */
 }
@@ -52,17 +38,20 @@ h1{
 h2 {
     font-size: 20px;
     font-weight: 400;
-    color: #444; /*Couleur txt*/
+    color: #444; /* Couleur txt */
 }
 
-
-.subtitle{
-    margin-bottom: 100px; /*Ajoute un espace entre mon sous-titre et le sélecteur3 */
+p {
+    max-width: 700px; /* empêche le texte de s'étaler sur toute la largeur */
+    margin: 0 auto; /* centre le bloc (même principe que le tableau) */
 }
 
+.subtitle {
+    margin-bottom: 100px; /* Ajoute un espace entre mon sous-titre et le sélecteur */
+}
 
-.lbl-select{
-    font-family: inherit; /* même police que le body, il hérite*/
+.lbl-select {
+    font-family: inherit; /* même police que le body, il hérite */
     font-size: 15px;
     text-align: center;
     border-radius: 8px;
@@ -75,10 +64,9 @@ h2 {
     cursor: pointer; /* petit plus amusant */
 }
 
-.lbl-select:hover { /*hore = quand on survole */
+.lbl-select:hover { /* hover = quand on survole */
     border-color: #888;
 }
-
 
 .lbl-select option {
     font-family: inherit;
@@ -90,23 +78,22 @@ h2 {
 
 table {
     margin: 20px auto;
-    border-collapse: collapse;  /* sans ça mes tableaux aurait des doubles traits par défaut (moches)*/
+    border-collapse: collapse; /* sans ça mes tableaux aurait des doubles traits par défaut (moches) */
 }
 
 th, td {
-    border: 1px solid #d0d7de; 
+    border: 1px solid #d0d7de;
     padding: 10px 20px;
 }
 
-.source-table{
+.source-table {
     font-size: 13px;
     font-style: italic;
     text-align: left;
     padding-left: 10px;
 }
 
-
-footer{
-    padding-bottom: 16px; /* padding : marge interne / bottom : le bas*/
+footer {
+    padding-bottom: 16px; /* padding : marge interne / bottom : le bas */
     text-align: center;
 }
