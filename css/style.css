@@ -59,6 +59,7 @@ h2 {
 
 .btns-pages a:hover{
     transform:scale(1.1); /* au survol petit zoom la vitesse est gérée juste au dessus (dans le code) avec le transition*/ 
+    cursor: pointer; /*Comme ça on voit bien que c'est des btns*/
 }
 
 #comparateur a{
