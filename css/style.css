@@ -41,7 +41,8 @@ h2 {
     color: #444; /* Couleur txt */
 }
 
-.btns-pages{
+.btns-pages {
+    display: flex; 
     justify-content: center;
     gap: 12px;
     margin-top: 16px;
@@ -53,6 +54,11 @@ h2 {
     color: #ffffff;
     text-decoration: none; /* Vire le underline par défaut des liens */
     border-radius: 8px;
+}
+
+.sep-liens {
+    width: 60%; /* Gère la longueur de la ligne de séparation */
+    margin: 24px auto; /* Gere les espaces haut  / bas des éléments */
 }
 
 p {
