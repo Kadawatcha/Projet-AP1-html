@@ -59,6 +59,10 @@ h2 {
 .sep-liens {
     width: 60%; /* Gère la longueur de la ligne de séparation */
     margin: 24px auto; /* Gere les espaces haut  / bas des éléments */
+    height: 4px; /* Epaisseur du trait de séparation */
+    border: none; /* sinon ça fait un rectangle chelou */
+    background-color: #999;
+    border-radius: 2px;
 }
 
 p {
