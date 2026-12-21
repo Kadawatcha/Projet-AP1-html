@@ -54,6 +54,11 @@ h2 {
     color: #ffffff;
     text-decoration: none; /* Vire le underline par défaut des liens */
     border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.btns-pages a:hover{
+    transform:scale(1.1); /* au survol petit zoom la vitesse est gérée juste au dessus (dans le code) avec le transition*/ 
 }
 
 #comparateur a{
