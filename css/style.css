@@ -16,7 +16,7 @@ body {
     /* Ducp la on a activé flexbox sauf lui il y mets par défaut en orientation verticale
     donc avec le flex direction on lui dit d'y mettre de haut en bas avec column
     https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/flex-direction pour les démos */
-    flex-direction: column;
+    flex-direction: column; /*Par défaut est en row : vertical */
     min-height: 100vh; /* force la page à faire au minimum 100% de la hauteur de l'écran (vh = hauteur de la fenêtre) */
     /* Tous les navigateurs par défaut ajoutent une marge de 8px à l'extérieur de notre body (me demandez pas pourquoi)
     Comme on vient de mettre min-height: 100vh, ça rajoute 8px en haut et en bas (100vh + 16px) donc la page déborde
@@ -39,6 +39,20 @@ h2 {
     font-size: 20px;
     font-weight: 400;
     color: #444; /* Couleur txt */
+}
+
+.btns-pages{
+    justify-content: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.btns-pages a{
+    padding: 10px 20px;
+    background-color: rgba(75, 131, 27, 0.671);
+    color: #ffffff;
+    text-decoration: none; /* Vire le underline par défaut des liens */
+    border-radius: 8px;
 }
 
 p {
