@@ -16,7 +16,7 @@ body {
     /* Ducp la on a activé flexbox sauf lui il y mets par défaut en orientation verticale
     donc avec le flex direction on lui dit d'y mettre de haut en bas avec column
     https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/flex-direction pour les démos */
-    flex-direction: column; /*Par défaut est en row : vertical */
+    flex-direction: column; /*Par défaut est en row : vertical donc on mets en colone*/
     min-height: 100vh; /* force la page à faire au minimum 100% de la hauteur de l'écran (vh = hauteur de la fenêtre) */
     /* Tous les navigateurs par défaut ajoutent une marge de 8px à l'extérieur de notre body (me demandez pas pourquoi)
     Comme on vient de mettre min-height: 100vh, ça rajoute 8px en haut et en bas (100vh + 16px) donc la page déborde
@@ -111,3 +111,68 @@ footer {
 
 /* PAGES */
 
+.subtitle-pgs {
+    font-size: 20px;
+    font-weight: 400;
+    color: #444; /* Couleur txt */
+}
+
+/* PAGES */
+
+.subtitle-pgs {
+    font-size: 20px;
+    font-weight: 400;
+    color: #444;
+    margin-bottom: 32px;
+}
+.carplus {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #d0d7de; 
+    border-radius: 10px;
+    padding: 24px 28px;
+    text-align: left;     
+}
+
+.card h3 {
+    margin: 0 0 16px;
+    font-size: 20px;
+}
+
+.plus {
+    color: rgb(62, 110, 22);
+}
+
+.moins {
+    color: #a93226;
+}
+
+.card ul {
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+.card li {
+    margin-bottom: 10px;
+}
+
+.card ul ul {
+    margin-top: 6px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.txt-final p {
+    margin-left: 0;
+    margin-right: 0;
+    max-width: 900px;
+}
