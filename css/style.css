@@ -25,9 +25,20 @@ body {
     overflow-x: hidden; /* Supprime la barre de défilement horizontale, on n'en a pas besoin */
 }
 
+body.home{
+    background-color: #f7fcbfd2;
+}
+
 main {
     flex-grow: 1; /* prend tout l'espace vertical libre disponible : donc pousse le footer en bas d'écran même s'il n'y a pas d'éléments */
     text-align: center;
+}
+
+.logo-website {
+    width: 120px;
+    position: absolute;
+    top: 16px;
+    right: 16px;
 }
 
 h1 {
