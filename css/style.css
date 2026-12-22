@@ -10,6 +10,11 @@ margin :
 4 valeurs (margin: 10px 20px 30px 40px;). Haut, droite, bas, gauche.
 */
 
+html {
+    zoom: 1.20;
+}
+
+
 body {
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* police sans-serif */
     display: flex; /* active Flexbox pour gérer la position du footer principalement */
@@ -33,10 +38,10 @@ main {
 }
 
 .logo-website {
-    width: 170px;
+    width: 130px;
     position: absolute;
-    top: 16px;
-    right: 16px;
+    top: 10px;
+    right: 10px;
 }
 
 h1 {
