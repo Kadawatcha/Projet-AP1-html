@@ -221,6 +221,7 @@ footer a{
 .txt-final img{
     border-radius: 20px;
     width: 500px;
+    height: fit-content; /*Permet a l'image de ne pas se déformer si on a un petit écran  */
     margin-right: 30px;
 }
 /*
