@@ -23,11 +23,9 @@ body {
     et ça crée un scroll inutile + un bord vide sur les côtés (les 4 ducp), donc on supprime ça avec margin: 0 */
     margin: 0;
     overflow-x: hidden; /* Supprime la barre de défilement horizontale, on n'en a pas besoin */
+    background-color: #b7c7ee;
 }
 
-body.home{
-    background-color: #f7fcbfd2;
-}
 
 main {
     flex-grow: 1; /* prend tout l'espace vertical libre disponible : donc pousse le footer en bas d'écran même s'il n'y a pas d'éléments */
@@ -61,8 +59,8 @@ h2 {
 
 .btns-pages a{
     padding: 10px 20px;
-    background-color: rgba(75, 131, 27, 0.671);
-    color: #ffffff;
+    /* background-color: #159ca0;   Etait un fond par défaut, pour éviter de s'embeter le style a été décalé dans le html balise style*/
+    color: #000000;
     text-decoration: none; /* Vire le underline par défaut des liens */
     border-radius: 8px;
     transition: transform 0.3s ease;
@@ -73,8 +71,10 @@ h2 {
     cursor: pointer; /*Comme ça on voit bien que c'est des btns*/
 }
 
+
+
 #comparateur a{
-    background-color: #444; 
+    background-color: #0078d8; 
 }
 
 .sep-liens {
