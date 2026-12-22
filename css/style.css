@@ -79,11 +79,13 @@ h2 {
 
 .sep-liens {
     width: 60%; /* Gère la longueur de la ligne de séparation */
+    max-width: 600px; /*Sinon ça me gfaisait n'importe quoi sur mon grand écran (s'étale sur tpoute la page, bien moche) donc je lui impose des limites */ 
     margin: 24px auto; /* Gere les espaces haut  / bas des éléments */
     height: 4px; /* Epaisseur du trait de séparation */
     border: none; /* sinon ça fait un rectangle chelou */
     background-color: #999;
     border-radius: 2px;
+
 }
 
 p {
@@ -114,8 +116,18 @@ th, td {
 }
 
 footer {
+    font-size: 13px;
     padding-bottom: 16px; /* padding : marge interne / bottom : le bas */
     text-align: center;
+}
+
+.footer-separator {
+    height: 2px;
+    background-color: #999;
+}
+
+footer a{
+    text-decoration: none;
 }
 
 
