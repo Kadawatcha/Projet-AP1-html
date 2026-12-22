@@ -142,14 +142,6 @@ footer a{
 .subtitle-pgs {
     font-size: 20px;
     font-weight: 400;
-    color: #444; /* Couleur txt */
-}
-
-/* PAGES */
-
-.subtitle-pgs {
-    font-size: 20px;
-    font-weight: 400;
     color: #444;
     margin-bottom: 32px;
 }
