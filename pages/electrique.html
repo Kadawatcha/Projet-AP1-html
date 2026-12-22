@@ -1,3 +1,6 @@
+<!DOCTYPE html>
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <title>Megacar - La voiture électrique</title>
@@ -5,38 +8,59 @@
     <link rel="icon" href="../img/icon.png">
 </head>
 
-
-
 <body>
     <main>
-        <h1 class="title"> 
-            Découvrez l'avenir de la mobilité en voiture avec Megacar
+        <h1 class="title">
+            La voiture électrique : présentation
         </h1>
 
-        <br>
-
-        <h2 class="subtitle">
-            Utilisez nos comparateurs pour réduire votre impact carbonne en fonction de votre type de voiture ou encore vos habitudes de trajets...
+        <h2 class="subtitle-pgs">
+            Voici les différents avantages et inconvénients d'une voiture électrique :
         </h2>
 
+        <div class="carplus">
+            <div class="card">
+                <h3 class="plus">Avantages</h3>
+                <ul>
+                    <li>
+                        Recharge à la maison ou sur borne
+                        <ul>
+                            <li>Recharge même en roulant lorsqu'on freine</li>
+                        </ul>
+                    </li>
+                    <li>Rendement de la voiture supérieur à 85 %-90 %</li>
+                    <li>Autonomie allant jusqu'à 600 km</li>
+                </ul>
+            </div>
 
-        <h3 class="selctor">Tout d'abord choisisez votre type de voiture </h3>
-      
-        <select name="type-car" class="lbl-select" id="select-car">
-            <option value="" selected disabled hidden>-- Choisissez un type --</option>
-            <option value="pages/thermique.html">Thermique</option>
-            <!-- <option value="pages/hybride.html">Hybride</option> -->
-            <option value="pages/electrique.html">Électrique</option>
-            <option value="pages/hydrogene.html">Hydrogène</option>
-        </select>
+            <div class="card">
+                <h3 class="moins">Inconvénients</h3>
+                <ul>
+                    <li>Temps de charge allant de 15 min à plusieurs heures (à domicile)</li>
+                    <li>Prix assez élevé (ex. : +10 000 € sur une petite citadine)</li>
+                    <li>Fabrication des batteries polluante</li>
+                    <li>Usure des batteries</li>
+                </ul>
+            </div>
+        </div>
 
 
-       
 
+        
+        <div class="txt-final">
+            <p>
+                La voiture éléctrique est donc un moyen de transport qui parait écologique mais qui n'a pas forcément
+            </p>
+        </div>
 
+        
     </main>
+
     <footer>
         <hr>
-        Créé par kadawatcha | <a href="https://github.com/Kadawatcha" target="_blank">https://github.com/Kadawatcha</a></footer>
-    <script src="js/script.js"></script>
+        Créé par <a href="https://github.com/Kadawatcha" target="_blank">Kadawatcha</a> pour l'AP1 SIN
+    </footer>
+    <script src="../js/script.js"></script>
 </body>
+
+</html>
