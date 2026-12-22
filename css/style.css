@@ -93,8 +93,8 @@ h2 {
 
 }
 
-p {
-    max-width: 700px; /* empêche le texte de s'étaler sur toute la largeur */
+.txt-home {
+    max-width: 600px; /* empêche le texte de s'étaler sur toute la largeur */
     margin: 0 auto; /* centre le bloc (même principe que le tableau) */
 }
 
@@ -199,8 +199,26 @@ footer a{
     color: #555;
 }
 
+
+
+.txt-final{
+    display: flex;
+}
+
+
 .txt-final p {
-    margin-left: 0;
-    margin-right: 0;
-    max-width: 900px;
+    margin-top: 50px;
+    margin-right: 10px
+
+}
+
+.txt-final img{
+    border-radius: 20px;
+}
+
+.img-therm{
+    width: 500px;
+    margin-top: 50px;
+    margin-right: 30px;
+    margin-bottom: 50px;
 }
