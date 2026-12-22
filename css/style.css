@@ -207,8 +207,13 @@ footer a{
 
 
 .txt-final p {
+    margin: 10px;
     margin-top: 50px;
-    margin-right: 10px
+    border: 2px solid #4f3434;
+    border-radius: 20px;
+    text-align: left;
+    font-size: 15px;
+    padding: 5px 5px 5px 5px;
 
 }
 
