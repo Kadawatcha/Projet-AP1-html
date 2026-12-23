@@ -11,17 +11,18 @@
 <body>
     <main>
         <h1>Vous n'arrivez pas à vous décider ?</h1>
-        <h2>Notre tableau comparatif va sûrement pouvoir vous aiguiller vers une motorisation plus adaptée et
-            écologique.</h2>
+        <h2 class="title-tab">Voici notre tableau comparatif qui va sûrement pouvoir vous aiguiller vers une motorisation plus adaptée et
+            écologique :</h2>
 
 
-        <table>
-            <thead>
+        <table class="car-data">
+            <thead class="head-tab">
                 <tr>
                     <th style="border: none;"></th>
                     <th>Thermique</th>
                     <th>Électrique</th>
                     <th>Hydrogène</th>
+                </tr>
                 <tr>
                     <th style="border: none;"></th>
                     <th>BMW 320i</th>
@@ -75,7 +76,12 @@
                 </tr>
                 <tr>
                     <th>Entretien</th>
-                    <td>Tous les 2 ans ou 30 000 km</td>
+
+
+     <!--&nbsp; espace insécable (je l'ai découvert grace a l'ia evidemment) 
+     ça évite que mon 30 000 se sépare et fasse 30 (ligne du dessous) 000 km 
+     c'est voulu que ça passe a la ligne en dessous (voir css)-->
+                    <td>Tous les 2 ans ou 30&nbsp;000&nbsp;km</td>
                     <td>/</td>
                     <td>/</td>
                 </tr>
@@ -85,14 +91,35 @@
                     <td>0</td>
                     <td>0</td>
                 </tr>
-                <tr></tr>
+                <tr>
+                    <th>Rendement</th>
+                    <td>20%</td>
+                    <td>60%</td>
+                    <td>30%</td>
+                </tr>
             </tbody>
         </table>
 
 
         <div>
             <section>
-                <p>Comme vous avez pu le voir avec les différentes données ci-dessus </p>
+                <p>Comme vous avez pu le voir avec les différentes données ci-dessus il n'y a pas de voiture qui coche
+                    toutes les cases
+                    pour être la voiture de demain, écologique sans polluer, ou très peu.
+                </p>
+                <p>
+                    Parce que l'on n'en parle pas assez mais il y a la voiture pendant son fonctionnement (sur quoi sont
+                    basés les données du tableau) mais il y a aussi
+                    l'avant et l'après : sa construction et sa "destruction" (ou recyclage pour certainespièces).
+                </p>
+                <p> C'est d'ailleurs pour cela que le rendement de la voiture électrique ici la Tesla ne dépasse pas 60% et
+                    encore pire pour la voiture à hydrogène on compte 30% pour cette Toyota, l'eau (sous forme de
+                    vapeur) rejetée n'est pas utilisée. Pour ce qui est de la voiture thermique c'est principalement la
+                    chaleur, d'ou le nom voiture <strong>"thermique" !</strong> et pas voiture à essence ! (ou diesel)
+                </p>
+                <p>
+                    Pour l'achat d'un véhicule nous vous déconseillons l'hydrogène : il existe très peu de modèles en circulations et ce sont surtout des véhicules en phase de tests.
+                </p>
 
             </section>
         </div>
@@ -108,7 +135,7 @@
     <footer>
         <hr class="footer-separator">
         Visitez aussi les voitures : <a href="thermique.html">thermiques</a> / <a href="electrique.html">électriques</a>
-        / <a href="hydrogene.html">Hydrogènes</a> ou bien le
+        / <a href="hydrogene.html">Hydrogènes</a>
         <br>
         <a href="../index.html">Go back home</a> | Créé par kad
     </footer>
