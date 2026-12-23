@@ -8,234 +8,245 @@ margin :
 2 valeurs (margin: 10px 20px;). 10px en haut/bas, 20px à gauche/droite.
 3 valeurs (margin: 10px 20px 30px;). 10px en haut, 20px à gauche/droite, 30px en bas.
 4 valeurs (margin: 10px 20px 30px 40px;). Haut, droite, bas, gauche.
+
+
+
+
+
+Le trait de gauche d'une cellule est en fait le trait de droite de la 
+cellule d'à côté, pareil pour le haut 
+
+*/
 */
 
 html {
-    zoom: 1.17;
+  zoom: 1.17;
 }
-
 
 body {
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* police sans-serif */
-    display: flex; /* active Flexbox pour gérer la position du footer principalement */
-    /* Ducp la on a activé flexbox sauf lui il y mets par défaut en orientation verticale
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif; /* police sans-serif */
+  display: flex; /* active Flexbox pour gérer la position du footer principalement */
+  /* Ducp la on a activé flexbox sauf lui il y mets par défaut en orientation verticale
     donc avec le flex direction on lui dit d'y mettre de haut en bas avec column
     https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/flex-direction pour les démos */
-    flex-direction: column; /*Par défaut est en row : vertical donc on mets en colone*/
-    min-height: 100vh; /* force la page à faire au minimum 100% de la hauteur de l'écran (vh = hauteur de la fenêtre) */
-    /* Tous les navigateurs par défaut ajoutent une marge de 8px à l'extérieur de notre body (me demandez pas pourquoi)
+  flex-direction: column; /*Par défaut est en row : vertical donc on mets en colone*/
+  min-height: 100vh; /* force la page à faire au minimum 100% de la hauteur de l'écran (vh = hauteur de la fenêtre) */
+  /* Tous les navigateurs par défaut ajoutent une marge de 8px à l'extérieur de notre body (me demandez pas pourquoi)
     Comme on vient de mettre min-height: 100vh, ça rajoute 8px en haut et en bas (100vh + 16px) donc la page déborde
     et ça crée un scroll inutile + un bord vide sur les côtés (les 4 ducp), donc on supprime ça avec margin: 0 */
-    margin: 0;
-    overflow-x: hidden; /* Supprime la barre de défilement horizontale, on n'en a pas besoin */
-    background-color: #b7c7ee;
+  margin: 0;
+  overflow-x: hidden; /* Supprime la barre de défilement horizontale, on n'en a pas besoin */
+  background-color: #b7c7ee;
 }
 
-
 main {
-    flex-grow: 1; /* prend tout l'espace vertical libre disponible : donc pousse le footer en bas d'écran même s'il n'y a pas d'éléments */
-    text-align: center;
+  flex-grow: 1; /* prend tout l'espace vertical libre disponible : donc pousse le footer en bas d'écran même s'il n'y a pas d'éléments */
+  text-align: center;
 }
 
 .logo-website {
-    width: 130px;
-    position: absolute;
-    top: 10px;
-    right: 10px;
+  width: 130px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
 }
 
 h1 {
-    font-size: 32px;
-    font-weight: 700; /* Epaisseur des lettres */
+  font-size: 32px;
+  font-weight: 700; /* Epaisseur des lettres */
 }
 
 h2 {
-    font-size: 20px;
-    font-weight: 400;
-    color: #444; /* Couleur txt */
+  font-size: 20px;
+  font-weight: 400;
+  color: #444; /* Couleur txt */
 }
 
 .btns-pages {
-    display: flex; 
-    justify-content: center;
-    gap: 12px;
-    margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
 }
 
-.btns-pages a{
-    padding: 10px 20px;
-    /* background-color: #159ca0;   Etait un fond par défaut, pour éviter de s'embeter le style a été décalé dans le html balise style*/
-    color: #000000;
-    text-decoration: none; /* Vire le underline par défaut des liens */
-    border-radius: 8px;
-    transition: transform 0.3s ease;
+.btns-pages a {
+  padding: 10px 20px;
+  /* background-color: #159ca0;   Etait un fond par défaut, pour éviter de s'embeter le style a été décalé dans le html balise style*/
+  color: #000000;
+  text-decoration: none; /* Vire le underline par défaut des liens */
+  border-radius: 8px;
+  transition: transform 0.3s ease;
 }
 
-.btns-pages a:hover{
-    transform:scale(1.1); /* au survol petit zoom la vitesse est gérée juste au dessus (dans le code) avec le transition*/ 
-    cursor: pointer; /*Comme ça on voit bien que c'est des btns*/
+.btns-pages a:hover {
+  transform: scale(
+    1.1
+  ); /* au survol petit zoom la vitesse est gérée juste au dessus (dans le code) avec le transition*/
+  cursor: pointer; /*Comme ça on voit bien que c'est des btns*/
 }
 
-
-
-#comparatif a{
-    background-color: #0078d8; 
+#comparatif a {
+  background-color: #0078d8;
 }
 
 .sep-liens {
-    width: 60%; /* Gère la longueur de la ligne de séparation */
-    max-width: 600px; /*Sinon ça me gfaisait n'importe quoi sur mon grand écran (s'étale sur tpoute la page, bien moche) donc je lui impose des limites */ 
-    margin: 24px auto; /* Gere les espaces haut  / bas des éléments */
-    height: 4px; /* Epaisseur du trait de séparation */
-    border: none; /* sinon ça fait un rectangle chelou */
-    background-color: #999;
-    border-radius: 2px;
-
+  width: 60%; /* Gère la longueur de la ligne de séparation */
+  max-width: 600px; /*Sinon ça me gfaisait n'importe quoi sur mon grand écran (s'étale sur tpoute la page, bien moche) donc je lui impose des limites */
+  margin: 24px auto; /* Gere les espaces haut  / bas des éléments */
+  height: 4px; /* Epaisseur du trait de séparation */
+  border: none; /* sinon ça fait un rectangle chelou */
+  background-color: #999;
+  border-radius: 2px;
 }
 
 .txt-home {
-    max-width: 600px; /* empêche le texte de s'étaler sur toute la largeur */
-    margin: 0 auto; /* centre le bloc (même principe que le tableau) */
+  max-width: 600px; /* empêche le texte de s'étaler sur toute la largeur */
+  margin: 0 auto; /* centre le bloc (même principe que le tableau) */
 }
 
 .subtitle {
-    margin-bottom: 100px; /* Ajoute un espace entre mon sous-titre et le sélecteur */
+  margin-bottom: 100px; /* Ajoute un espace entre mon sous-titre et le sélecteur */
 }
-
 
 table {
-    margin: 20px auto;
-    border-collapse: collapse; /* sans ça mes tableaux aurait des doubles traits par défaut (moches) */
+  margin: 20px auto;
+  border-collapse: collapse; /* sans ça mes tableaux aurait des doubles traits par défaut (moches) */
 }
 
-th, td {
-    border: 1px solid #d0d7de;
-    padding: 10px 20px;
+th,
+td {
+  border: 1px solid #d0d7de;
+  padding: 10px 20px;
 }
 
 .source-table {
-    font-size: 13px;
-    font-style: italic;
-    text-align: left;
-    padding-left: 10px;
+  font-size: 13px;
+  font-style: italic;
+  text-align: left;
+  padding-left: 10px;
 }
 
 footer {
-    font-size: 13px;
-    padding-bottom: 16px; /* padding : marge interne / bottom : le bas */
-    text-align: center;
+  font-size: 13px;
+  padding-bottom: 16px; /* padding : marge interne / bottom : le bas */
+  text-align: center;
 }
 
 .footer-separator {
-    height: 2px;
-    background-color: #999;
+  height: 2px;
+  background-color: #999;
 }
 
-footer a{
-    text-decoration: none;
+footer a {
+  text-decoration: none;
 }
-
-
 
 /* PAGES */
 
 .subtitle-pgs {
-    font-size: 20px;
-    font-weight: 400;
-    color: #444;
-    margin-bottom: 32px;
+  font-size: 20px;
+  font-weight: 400;
+  color: #444;
+  margin-bottom: 32px;
 }
 .carplus {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-    margin-right: auto;
-    margin-left: auto;
-    padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 0 20px;
 }
 
 .card {
-    background-color: #fff;
-    border: 1px solid #d0d7de; 
-    border-radius: 10px;
-    padding: 24px 28px;
-    text-align: left;     
+  background-color: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  padding: 24px 28px;
+  text-align: left;
 }
 
 .card h3 {
-    margin: 0 0 16px;
-    font-size: 20px;
+  margin: 0 0 16px;
+  font-size: 20px;
 }
 
 .plus {
-    color: rgb(62, 110, 22);
+  color: rgb(62, 110, 22);
 }
 
 .moins {
-    color: #a93226;
+  color: #a93226;
 }
 
 .card ul {
-    margin: 0;
-    padding-left: 20px;
-    line-height: 1.6;
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.6;
 }
 
 .card li {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .card ul ul {
-    margin-top: 6px;
-    font-size: 0.95em;
-    color: #555;
+  margin-top: 6px;
+  font-size: 0.95em;
+  color: #555;
 }
 
-
-
-.txt-final{
-    display: flex;
-    gap: 30px; /*Espace entre les  2elements donc la voiture et le txt paragraphe  */
-    margin-top: 50px;
-    
+.txt-final {
+  display: flex;
+  gap: 30px; /*Espace entre les  2elements donc la voiture et le txt paragraphe  */
+  margin-top: 50px;
 }
-
 
 .txt-final p {
-    border: 2px solid #0f41c1;
-    border-radius: 20px;
-    text-align: left;
-    font-size: 15px;
-    padding: 15px 15px 15px 15px;
-    margin-left: 20px;
+  border: 2px solid #0f41c1;
+  border-radius: 20px;
+  text-align: left;
+  font-size: 15px;
+  padding: 15px 15px 15px 15px;
+  margin-left: 20px;
 }
 
-.txt-final img{
-    border-radius: 20px;
-    width: 500px;
-    height: fit-content; /*Permet a l'image de ne pas se déformer si on a un petit écran  */
-    margin-right: 30px;
+.txt-final img {
+  border-radius: 20px;
+  width: 500px;
+  height: fit-content; /*Permet a l'image de ne pas se déformer si on a un petit écran  */
+  margin-right: 30px;
 }
+
+/* comparatif */
+
 /*
-.img-therm{
-    width: 500px;
-    margin-top: 50px;
-    margin-right: 30px;
-    margin-bottom: 50px;
+
+
+.car-data {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 2px solid #0f41c1;
+    border-radius: 10px;
 }
 
-
-.img-elec{
-    width: 500px;
-    margin-top: 50px;
-    margin-right: 30px;
-    margin-bottom: 50px;
+.car-data th, .car-data td {
+    border-right: 1px solid #0f41c1;
+    border-bottom: 1px solid #0f41c1;
+    padding: 10px 20px;
 }
 
-.img-hydro{
-     width: 500px;
-    margin-top: 50px;
-    margin-right: 30px;
-    margin-bottom: 50px;
+/* Enlève le trait en trop tout à droite et tout en bas pour que seul le grand cadre apparaisse */
+.car-data th:last-child,
+.car-data td:last-child {
+  border-right: none;
+}
 
-}*/
+.car-data tbody tr:last-child th,
+.car-data tbody tr:last-child td {
+  border-bottom: none;
+}
