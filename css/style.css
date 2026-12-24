@@ -261,24 +261,51 @@ ul li::marker {
 
 /* Enlève le trait en trop tout à droite et tout en bas pour que seul le grand cadre apparaisse */
 
-
-
 .txt-final {
   margin-left: 100px;
   margin-right: 100px;
   margin-top: 50px;
 }
 
-.img-rdmt{
-  position: absolute;
-  right: 50px;
-  width: 700px;
+.img-rdmt,
+.img-km {
+  display: block; 
+  border-radius: 8px;
 }
-.img-km{
-  
+
+.img-rdmt {
+  width: 600px;
+  margin: 20px auto;
+  border: 2px solid #0078d8;
+}
+
+.img-km {
   width: 300px;
-  margin-top: 50px;
-  margin-bottom: 50px;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 50px; /* Pour séparer la barre de séparation 
+                          Fun
+                          Non en vrai c'est que la barre de séparation étant générique je préfére me baser sur l'image 
+                          que sur un id de balise ou autre pour gérer la distance 
+                          
+                          
+                          pour ce qui est du margin right et left en auto 
+                          c'est pour le centrage de l'image 
+                          
 
+                          j'aurai pu utiliser la methode de marges 
+                          margin valeur1 valeur2 (voir notes perso tout en haut)
+
+                          mais ça m'obligeait a toucher au haut alors que ce n'était pas l'objectif
+                          
+                          
+                        */
 }
 
+
+
+/*The end 
+
+Dans un "vrai" site web bien évidemment je n'aurai pas gardé mes 
+commentaires "étranges" si l'ont peut dire ça comme ça
+*/
