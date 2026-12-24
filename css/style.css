@@ -12,14 +12,19 @@ Notes perso :
 
 
 
-- Dans les tableaux :
+
 Le trait de gauche d'une cellule est en fait le trait de droite de la 
 cellule d'à côté, pareil pour le haut 
 
 */
 
 html {
-  zoom: 1.17;
+  zoom: 1.2; /*Petite "triche" pour ne pas avoir a modifier 1 par 1 la taille de tous les éléments des pages
+  Même si l'ia aurait très bien pu le faire pour moi mais j'ai essayé d'en faire le moins possible
+  D'ou le look pas ultra moderne du site
+  Mais bon il répond aux consignes : )*
+  
+  /
 }
 
 
