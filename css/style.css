@@ -103,21 +103,24 @@ h3 {
 
 #comparatif a {
   background-color: #0078d8;
+  margin-bottom: 20px;
 }
 
-.sep-liens {
+.sep-site {
   width: 60%; /* Gère la longueur de la ligne de séparation */
   max-width: 600px; /*Sinon ça me gfaisait n'importe quoi sur mon grand écran (s'étale sur tpoute la page, bien moche) donc je lui impose des limites */
-  margin: 24px auto; /* Gere les espaces haut  / bas des éléments */
   height: 4px; /* Epaisseur du trait de séparation */
   border: none; /* sinon ça fait un rectangle chelou */
-  background-color: #999;
+  background-color: #0f41c1;
   border-radius: 2px;
 }
 
 .txt-home {
-  max-width: 600px; /* empêche le texte de s'étaler sur toute la largeur */
-  margin: 0 auto; /* centre le bloc (même principe que le tableau) */
+  width: fit-content; /* s'adapte à la largeur de la ligne la plus longue donc sep site juste au dessus  */
+  max-width: 60%;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: left;
 }
 
 .subtitle {
@@ -257,17 +260,25 @@ ul li::marker {
 }
 
 /* Enlève le trait en trop tout à droite et tout en bas pour que seul le grand cadre apparaisse */
-.car-data th:last-child,
-.car-data td:last-child {
-  border-right: none;
-}
 
-.car-data tbody tr:last-child th,
-.car-data tbody tr:last-child td {
-  border-bottom: none;
-}
+
 
 .txt-final {
   margin-left: 100px;
   margin-right: 100px;
+  margin-top: 50px;
 }
+
+.img-rdmt{
+  position: absolute;
+  right: 50px;
+  width: 700px;
+}
+.img-km{
+  
+  width: 300px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+
+}
+
