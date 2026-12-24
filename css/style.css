@@ -159,6 +159,13 @@ footer a {
   text-decoration: none;
 }
 
+ul li::marker { 
+  content: "➜ "; 
+  color: #0f41c1;
+  font-weight: bold;
+}
+
+
 /* PAGES */
 
 .subtitle-pgs {
