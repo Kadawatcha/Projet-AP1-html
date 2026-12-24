@@ -220,13 +220,13 @@ ul li::marker {
   color: #555;
 }
 
-.txt-final {
+.txt-resume {
   display: flex;
   gap: 30px; /*Espace entre les  2elements donc la voiture et le txt paragraphe  */
   margin-top: 50px;
 }
 
-.txt-final p {
+.txt-resume p {
   border: 2px solid #0f41c1;
   border-radius: 20px;
   text-align: left;
@@ -235,7 +235,7 @@ ul li::marker {
   margin-left: 20px;
 }
 
-.txt-final img {
+.txt-resume img {
   border-radius: 20px;
   width: 500px;
   height: fit-content; /*Permet a l'image de ne pas se déformer si on a un petit écran  */
