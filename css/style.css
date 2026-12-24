@@ -28,7 +28,6 @@ html {
   */
 }
 
-
 body {
   font-family:
     system-ui,
@@ -75,7 +74,7 @@ h2 {
   text-align: center;
 }
 
-h3{
+h3 {
   text-align: center;
 }
 
@@ -159,12 +158,11 @@ footer a {
   text-decoration: none;
 }
 
-ul li::marker { 
-  content: "➜ "; 
+ul li::marker {
+  content: "➜ ";
   color: #0f41c1;
   font-weight: bold;
 }
-
 
 /* PAGES */
 
@@ -267,4 +265,9 @@ ul li::marker {
 .car-data tbody tr:last-child th,
 .car-data tbody tr:last-child td {
   border-bottom: none;
+}
+
+.txt-final {
+  margin-left: 100px;
+  margin-right: 100px;
 }
