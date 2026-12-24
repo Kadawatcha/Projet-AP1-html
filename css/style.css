@@ -3,7 +3,7 @@ Notes perso :
 
 - le padding suit l'ordre des aiguilles d'une montre !! HAUT / DROITE / BAS / GAUCHE
 
-margin :
+- margin :
 1 valeur (margin: 20px;). Applique 20px sur les 4 côtés.
 2 valeurs (margin: 10px 20px;). 10px en haut/bas, 20px à gauche/droite.
 3 valeurs (margin: 10px 20px 30px;). 10px en haut, 20px à gauche/droite, 30px en bas.
@@ -12,7 +12,7 @@ margin :
 
 
 
-Dans les tableaux :
+- Dans les tableaux :
 Le trait de gauche d'une cellule est en fait le trait de droite de la 
 cellule d'à côté, pareil pour le haut 
 
